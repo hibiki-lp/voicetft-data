@@ -1,45 +1,45 @@
 {
   "bracket": "master_plus",
   "files": {
-    "set18/16.23/master_plus/augments.json": {
+    "set19/16.24/master_plus/augments.json": {
       "bytes": 2,
       "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
     },
-    "set18/16.23/master_plus/comps.json": {
-      "bytes": 152917,
-      "sha256": "4af11835850c2a4a3b87196f323363739f7c10ad35984542d381aaf28d8ce0ab"
+    "set19/16.24/master_plus/comps.json": {
+      "bytes": 228170,
+      "sha256": "737758e4e85cf5b9ec24e7afc346ceb9d11095c9cfd2248ca42ecdf34d0a37fd"
     },
-    "set18/16.23/master_plus/items.json": {
-      "bytes": 22660,
-      "sha256": "317b00f1dc389a62dae8da5486e369622a6ddc07cf5f27278375b1489498c14b"
+    "set19/16.24/master_plus/items.json": {
+      "bytes": 23722,
+      "sha256": "f74a418af3bf589f4ace9457713bf95a1366e54d64e7383000585ba256e47d04"
     },
-    "set18/16.23/master_plus/traits.json": {
-      "bytes": 12362,
-      "sha256": "49d02ad54804c4f2d9e6ab540efca37ef1b8111c43e864665653d12f18753ec8"
+    "set19/16.24/master_plus/traits.json": {
+      "bytes": 15550,
+      "sha256": "7a7d8a0a9db3d159d24aaccfda4ff713c941f6014a49e5df310974cc1fda1cf8"
     },
-    "set18/16.23/master_plus/unit_builds.json": {
-      "bytes": 163622,
-      "sha256": "b408f832fb968ba7f4cf1b8b093b208d3349a6cf27bbef3e30692bd89f62d878"
+    "set19/16.24/master_plus/unit_builds.json": {
+      "bytes": 239717,
+      "sha256": "58c69236d917c60866379dbdfd0bfdfd749d72f8ef89fd9553dbb46b62c0b580"
     },
-    "set18/16.23/master_plus/unit_items.json": {
-      "bytes": 222878,
-      "sha256": "342ea28ac3433e734a590bca877c2f25c0d68053efafee148e841909cf202b52"
+    "set19/16.24/master_plus/unit_items.json": {
+      "bytes": 308828,
+      "sha256": "bb21f42a97e908c86799e0398ac45ea0072bbcddea46e2de066a57c5c9b15135"
     },
-    "set18/16.23/master_plus/units.json": {
-      "bytes": 27473,
-      "sha256": "bb9d0c9fff4a25dec172841065bc28fbd7055ded54b1468aff66178816df6daa"
+    "set19/16.24/master_plus/units.json": {
+      "bytes": 37783,
+      "sha256": "921839642fbc07966275b955f3b4f934824d8a0f9f93d9cd4a36a62a01fad203"
     },
-    "set18/names.json": {
-      "bytes": 149929,
-      "sha256": "c1e3278ae69894b92c3baa7f6fa200ed046484f7ea2b47b12dc3aef867f589af"
+    "set19/names.json": {
+      "bytes": 69186,
+      "sha256": "9d197a392bca320b4a673d2823ac16c317c7c2f435e440c92c760a96f407d763"
     }
   },
-  "games_total": 4570,
-  "generated_at": "2026-12-01T20:41:48.742443793+00:00",
-  "matches_total": 2056,
-  "patch": "16.23",
+  "games_total": 7056,
+  "generated_at": "2026-12-28T11:06:48.625450728+00:00",
+  "matches_total": 2299,
+  "patch": "16.24",
   "region": "global",
   "schema_version": 1,
-  "set": 18,
-  "snapshot_id": 65
+  "set": 19,
+  "snapshot_id": 66
 }
