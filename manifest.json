@@ -6,40 +6,40 @@
       "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
     },
     "set19/16.24/master_plus/comps.json": {
-      "bytes": 224635,
-      "sha256": "ec76ae47fa761bf9bc71dfaf2bc8153efb2ec8cac5c45bef971b6547bee53656"
+      "bytes": 233573,
+      "sha256": "713d5ccf9574b95ba9f3664c8a1ec331414ba47f24579e268dc6f4081af65f12"
     },
     "set19/16.24/master_plus/items.json": {
-      "bytes": 23460,
-      "sha256": "9d275a17c604e42add35b2be5059c9837bc3975d638e31c5add06d14166492cd"
+      "bytes": 23538,
+      "sha256": "b6a7f07548692a3389a0ffc6110c54dc739e77020729b625d99332de992528b7"
     },
     "set19/16.24/master_plus/traits.json": {
-      "bytes": 16002,
-      "sha256": "270a2cc7bf17ec747bc77a19203d6aa5f3217c2376f2407a850ccef971e5df5e"
+      "bytes": 16006,
+      "sha256": "e9418049386d0dc41f905725559b8f9006e6ad9bd7eb655dfdd5dac62f5fdad2"
     },
     "set19/16.24/master_plus/unit_builds.json": {
-      "bytes": 251360,
-      "sha256": "ba4d4eddc7822b90c8f1365c119ba357ea7927ce30cb1a227b59ebcf13f33722"
+      "bytes": 248593,
+      "sha256": "e97a76af9ae038139230b61636372ff42849204c982963d29412b3d242bf2951"
     },
     "set19/16.24/master_plus/unit_items.json": {
-      "bytes": 313536,
-      "sha256": "f302e807c66133a595aa5ce727a9d7ad294f548278a6c2c8ae46d6cf903689b4"
+      "bytes": 316545,
+      "sha256": "9630acfe770e28e0bad05a90b77d507dfb931b93b3d10ef058b933f9c40e58cf"
     },
     "set19/16.24/master_plus/units.json": {
-      "bytes": 37771,
-      "sha256": "4023b3973b17e5036111f8039a9f3afc0069f0353109eae8a4e11df87d26b1a5"
+      "bytes": 37914,
+      "sha256": "7bbebf7773161b62b2bf300dc7ba9f095d90d21ce18549820f0c26ce73f33234"
     },
     "set19/names.json": {
       "bytes": 69186,
       "sha256": "9d197a392bca320b4a673d2823ac16c317c7c2f435e440c92c760a96f407d763"
     }
   },
-  "games_total": 7104,
-  "generated_at": "2026-12-29T10:50:57.863843007+00:00",
-  "matches_total": 2315,
+  "games_total": 7190,
+  "generated_at": "2026-12-30T10:41:08.310505881+00:00",
+  "matches_total": 2325,
   "patch": "16.24",
   "region": "global",
   "schema_version": 1,
   "set": 19,
-  "snapshot_id": 67
+  "snapshot_id": 68
 }
